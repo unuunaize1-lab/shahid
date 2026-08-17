@@ -1,0 +1,101 @@
+.floatingWidget {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 990;
+  background: rgba(23, 23, 23, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-champagne-gold);
+  border-radius: 30px;
+  padding: 8px 16px;
+  color: var(--color-warm-ivory);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.floatingWidget:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 35px rgba(184, 155, 94, 0.2);
+}
+
+.widgetContent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.musicLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 8px;
+  border-right: 1px solid rgba(184, 155, 94, 0.3);
+}
+
+.labelText {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  font-weight: 600;
+  color: var(--color-champagne-gold);
+}
+
+.equalizer {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+
+.equalizer span {
+  width: 2px;
+  height: 4px;
+  background: var(--color-champagne-gold);
+  border-radius: 1px;
+}
+
+.animating span:nth-child(1) {
+  animation: eq 1s infinite ease-in-out;
+}
+.animating span:nth-child(2) {
+  animation: eq 1.2s infinite ease-in-out 0.2s;
+}
+.animating span:nth-child(3) {
+  animation: eq 0.8s infinite ease-in-out 0.4s;
+}
+
+@keyframes eq {
+  0%, 100% { height: 3px; }
+  50% { height: 12px; }
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.controlBtn {
+  background: transparent;
+  border: none;
+  color: var(--color-warm-ivory);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.controlBtn:hover {
+  background: rgba(184, 155, 94, 0.2);
+  color: var(--color-champagne-gold);
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+}

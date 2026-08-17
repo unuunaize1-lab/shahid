@@ -14,6 +14,7 @@ export interface GalleryItem {
 export interface InvitationConfig {
   hosts: string[];
   hostSubtitle?: string;
+  blessing?: string;
   event: {
     title: string;
     date: string; // ISO format: YYYY-MM-DD
@@ -53,18 +54,19 @@ export interface InvitationConfig {
 
 export const invitation: InvitationConfig = {
   hosts: [
-    "Madhavan Nair",
-    "Lekshmi Nair"
+    "Shahid",
+    "Family"
   ],
-  hostSubtitle: "along with our children Ananya & Siddharth",
+  hostSubtitle: "along with family & loved ones",
+  blessing: "With immense gratitude to Almighty God — Thank God",
 
   event: {
     title: "House Warming Ceremony",
-    date: "2026-09-12",
-    time: "09:30 AM – 01:00 PM IST",
-    formattedDate: "Saturday, 12th September 2026",
+    date: "2026-08-23",
+    time: "05:00 AM IST (Subh)",
+    formattedDate: "Sunday, 23rd August 2026",
     timezone: "Asia/Kolkata",
-    isoDateTime: "2026-09-12T09:30:00+05:30"
+    isoDateTime: "2026-08-23T05:00:00+05:30"
   },
 
   venue: {
@@ -81,50 +83,43 @@ export const invitation: InvitationConfig = {
   },
 
   rsvp: {
-    whatsappNumber: "919847000000",
+    whatsappNumber: "917736672046",
     customMessage: "Hello! Thank you for inviting me to your house-warming ceremony at HiLITE Residency. I would be happy to join you."
   },
 
   music: {
     enabled: true,
-    url: "https://assets.mixkit.co/music/preview/mixkit-ambient-piano-and-strings-1076.mp3",
-    title: "Cinematic Sanctuary"
+    url: "/audio/music.mp3",
+    title: "Background Music"
   },
 
   gallery: [
     {
       id: "1",
-      url: "/images/gallery-1.jpg",
-      caption: "Living Space & Natural Sanctuary",
-      alt: "Modern architectural living room with warm wood and ivory textures",
+      url: "/images/gallery-1.png",
+      caption: "HiLITE Residency Aerial View",
+      alt: "Aerial view of HiLITE Residency towers surrounded by lush greenery",
       aspectRatio: "portrait"
     },
     {
       id: "2",
-      url: "/images/gallery-2.jpg",
-      caption: "Balcony Vista Over Calicut",
-      alt: "Panoramic balcony view from HiLITE Residency Tower 2",
+      url: "/images/gallery-2.png",
+      caption: "HiLITE City Township Night Vista",
+      alt: "Panoramic illuminated night view of HiLITE City township and mall complex",
       aspectRatio: "landscape"
     },
     {
       id: "3",
-      url: "/images/gallery-3.jpg",
-      caption: "Artisanal Wooden Accents",
-      alt: "Minimalist teak wood dining and craft detail",
-      aspectRatio: "square"
-    },
-    {
-      id: "4",
-      url: "/images/gallery-4.jpg",
-      caption: "Serene Courtyard Light",
-      alt: "Warm golden sunlight illuminating ivory walls",
-      aspectRatio: "portrait"
+      url: "/images/hi-lite-city-flat-for-sale-calicut.png",
+      caption: "HiLITE City Residential Community",
+      alt: "Panoramic architectural view of HiLITE City complex in Calicut",
+      aspectRatio: "landscape"
     }
   ],
 
   meta: {
     title: "You're Invited — House Warming Ceremony | HiLITE Residency",
     description: "Join us as we celebrate the beginning of a beautiful new chapter in our new home at HiLITE Residency, Calicut.",
-    ogImage: "/images/hero-bg.jpg"
+    ogImage: "/images/hero-bg.png"
   }
 };

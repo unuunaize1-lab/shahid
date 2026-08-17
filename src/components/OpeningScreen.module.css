@@ -1,0 +1,138 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: var(--color-charcoal);
+  color: var(--color-warm-ivory);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  overflow: hidden;
+  transition: opacity 0.8s cubic-bezier(0.77, 0, 0.175, 1), transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.fadeOut {
+  opacity: 0;
+  transform: translateY(-100%);
+  pointer-events: none;
+}
+
+.ambientBg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(184, 155, 94, 0.15) 0%, rgba(23, 23, 23, 0.95) 70%);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeInContent 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--color-champagne-gold);
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: 0.05em;
+  color: var(--color-warm-ivory);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+
+.lineDivider {
+  width: 60px;
+  height: 1px;
+  background: var(--color-champagne-gold);
+  margin-bottom: 3rem;
+  opacity: 0.6;
+}
+
+.openButton {
+  background: transparent;
+  border: 1px solid var(--color-champagne-gold);
+  color: var(--color-warm-ivory);
+  padding: 18px 42px;
+  border-radius: 40px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+  min-height: 54px;
+}
+
+.openButton::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--color-champagne-gold);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 0;
+}
+
+.openButton:hover::before {
+  opacity: 0.15;
+}
+
+.openButton:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-champagne-gold-light);
+  box-shadow: 0 10px 30px rgba(184, 155, 94, 0.25);
+}
+
+.openButton:active {
+  transform: translateY(0);
+}
+
+.btnText {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--color-champagne-gold);
+}
+
+.btnSubtext {
+  position: relative;
+  z-index: 1;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  opacity: 0.6;
+  font-weight: 300;
+}
+
+@keyframes fadeInContent {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

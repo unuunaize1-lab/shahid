@@ -1,0 +1,97 @@
+.rsvpSection {
+  background-color: var(--color-soft-cream);
+  position: relative;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.badge {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--color-champagne-gold);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-charcoal);
+  margin-bottom: 1.5rem;
+}
+
+.quote {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  font-style: italic;
+  color: var(--color-muted-text);
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.whatsappBtn, .calendarBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 16px 36px;
+  border-radius: 35px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+
+.whatsappBtn {
+  background: var(--color-deep-olive);
+  color: var(--color-warm-ivory);
+  border: 1px solid var(--color-deep-olive);
+}
+
+.whatsappBtn:hover {
+  background: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(48, 56, 44, 0.25);
+}
+
+.calendarBtn {
+  background: transparent;
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-champagne-gold);
+}
+
+.calendarBtn:hover {
+  background: rgba(184, 155, 94, 0.12);
+  transform: translateY(-2px);
+}
+
+.btnIcon {
+  width: 20px;
+  height: 20px;
+}
